@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etNombre" type="id">name</item>
+    <item name="etCorreo" type="id">correo</item>
+    <item name="etMensaje" type="id">mensaje</item>
+    <item name="btnEnviar" type="id">Enviar</item>
+</resources>
